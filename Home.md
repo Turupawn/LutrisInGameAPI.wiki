@@ -1,6 +1,8 @@
 Welcome to the LutrisInGameAPI wiki!
 
-# Unlock Achievement
+# Achievements
+
+## Unlock Achievement
 
   Unlocks an achievement
 
@@ -18,8 +20,33 @@ Welcome to the LutrisInGameAPI wiki!
 
   `achievement_id=[integer]`
 
+## Get Achievements
 
-# Set Score
+  Returns all the achievements
+
+* **URL**
+
+  /achievements/get
+
+* **Method:**
+
+  `GET`
+  
+* **Params**
+ 
+  `Token=[string]`
+
+  `achievement_id=[integer]`
+
+  `user_id=[integer]`
+
+* **Response:**
+
+  * **Content:** `{"achivements":[{"id": 101, "name": "Perfect clear", "Description": "Just win" "}]}`
+
+# Lederboards
+
+## Set Score
 
   Uploads a score to a leaderboard
 
@@ -40,7 +67,7 @@ Welcome to the LutrisInGameAPI wiki!
    `score=[integer]`
 
 
-# Attach to leaderboard
+## Attach to lederboard
 
   Binds an attachment to a leaderboard score
 
@@ -61,7 +88,7 @@ Welcome to the LutrisInGameAPI wiki!
    `attachment=[string]`
 
 
-# Get Leaderboard
+## Get Leaderboard
 
   Returns all the leaderboards scores
 
@@ -79,8 +106,12 @@ Welcome to the LutrisInGameAPI wiki!
 
    `leaderboard_id=[integer]`
 
+* **Response:**
 
-# Get attachment
+  * **Content:** `{"entries":[{"id": 101, "name": "Perfect clear", "}]}`
+
+
+## Get attachment
 
   Returns a leaderoard score attachment
 
@@ -98,7 +129,13 @@ Welcome to the LutrisInGameAPI wiki!
 
    `score_id=[integer]`
 
-# Set stat
+* **Response:**
+
+  * **Content:** `{"attachment": "fsadfsadf"}`
+
+# Stats
+
+## Set stat
 
   Sets a stat value
 
@@ -118,7 +155,7 @@ Welcome to the LutrisInGameAPI wiki!
 
    `value=[string]`
 
-# Get stat
+## Get stat
 
   Returns a stat value
 
@@ -135,3 +172,7 @@ Welcome to the LutrisInGameAPI wiki!
    `Token=[string]`
 
    `stat_id=[integer]`
+
+* **Response:**
+
+  * **Content:** `{"stat":good ""}`
