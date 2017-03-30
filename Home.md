@@ -42,7 +42,9 @@ Welcome to the LutrisInGameAPI wiki!
 
 * **Response:**
 
-  * **Content:** `{"achivements":[{"id": 101, "name": "Perfect clear", "Description": "Just win" "}]}`
+  * **Content:** `{"achivements":[
+                    {id: 101, name: "Perfect clear", Description: "Just win", achieved_icon: "game/321/perfect_clear.png", unachieved_icon: "game/321/perfect_clear_unachieved.png"},
+                   ]}`
 
 # Lederboards
 
