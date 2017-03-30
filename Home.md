@@ -43,7 +43,7 @@ Welcome to the LutrisInGameAPI wiki!
 * **Response:**
 
   * **Content:** `{"achivements":[
-                    {id: 101, name: "Perfect clear", Description: "Just win", achieved_icon: "game/321/perfect_clear.png", unachieved_icon: "game/321/perfect_clear_unachieved.png"},
+                    {id: 101, name: "Perfect clear", Description: "Just win", achieved_icon: "game/321/perfect_clear.png", unachieved_icon: "game/321/perfect_clear_unachieved.png", progress_stat:{stat_id: 321, stat_name: "holas",min_value: 0, max_value: 100, current_value: 56}},
                    ]}`
 
 # Lederboards
