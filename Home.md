@@ -40,7 +40,7 @@
 
 * **Response:**
 
-  * **Content:** `{id: 54, type: "INT", name: "golazo", increment_only: true, max_change: 0, min_change: 0, max_value: 100, window: 0, default_value: 0, aggregated: 0, display_name: ""}`
+  * **Content:** `{value: 75, stat:{id: 54, type: "INT", name: "golazo", increment_only: true, max_change: 0, min_change: 0, max_value: 100, window: 0, default_value: 0, aggregated: 0, display_name: ""}}`
 
 # Achievements
 
@@ -85,14 +85,15 @@
 * **Response:**
 
   * **Content:** `{"achivements":[
-                    {id: 101, name: "Perfect clear", Description: "Just win", achieved_icon: "game/321/perfect_clear.png", unachieved_icon: "game/321/perfect_clear_unachieved.png", progress_stat:{stat_id: 321, stat_name: "holas",min_value: 0, max_value: 100, current_value: 56}},
+                    completed: true, achievement:{id: 101, name: "Win the game", Description: "Just win", achieved_icon: "game/321/win.png", unachieved_icon: "game/321/win.png", progress_stat:null},
+                    completed: false, achievement:{id: 102, name: "Win 100 times", Description: "Just over and over again", achieved_icon: "game/321/100wins.png", unachieved_icon: "game/321/100wins.png", progress_stat:{stat_id: 321, stat_name: "wins",min_value: 0, max_value: 100, current_value: 56}},
                    ]}`
 
-# Lederboards
+# Leaderboards
 
 ## Set Score
 
-  Uploads a score to a leaderboard
+  Uploads a score as a leaderboard entry
 
 * **URL**
 
@@ -111,9 +112,9 @@
    `score=[integer]`
 
 
-## Attach to lederboard
+## Attach to leaderboard
 
-  Binds an attachment to a leaderboard score
+  Binds an attachment to a leaderboard entry
 
 * **URL**
 
@@ -152,7 +153,11 @@
 
 * **Response:**
 
-  * **Content:** `{"entries":[{"id": 101, "name": "Perfect clear", "}]}`
+  * **Content:** `{"entries":[
+                    {entry:{id:321, score:100, rank:1}, user:{id:123, username:"StallmanSama"}},
+                    {entry:{id:322, score:70, rank:2}, user:{id:424, username:"SuperTux"}},
+                    {entry:{id:323, score:60, rank:3}, user:{id:235, username:"GentooMaster"}}
+                  ]}`
 
 
 ## Get attachment
