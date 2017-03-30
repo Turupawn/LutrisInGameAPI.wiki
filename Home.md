@@ -1,4 +1,46 @@
-Welcome to the LutrisInGameAPI wiki!
+# Stats
+
+## Set stat
+
+  Sets a stat value
+
+* **URL**
+
+  /stats/set
+
+* **Method:**
+
+  `Post`
+  
+* **Params**
+ 
+   `Token=[string]`
+
+   `stat_id=[integer]`
+
+   `value=[string]`
+
+## Get stat
+
+  Returns a stat value
+
+* **URL**
+
+  /stats/get
+
+* **Method:**
+
+  `GET`
+  
+* **Params**
+ 
+   `Token=[string]`
+
+   `stat_id=[integer]`
+
+* **Response:**
+
+  * **Content:** `{id: 54, type: "INT", name: "golazo", increment_only: true, max_change: 0, min_change: 0, max_value: 100, window: 0, default_value: 0, aggregated: 0, display_name: ""}`
 
 # Achievements
 
@@ -134,47 +176,3 @@ Welcome to the LutrisInGameAPI wiki!
 * **Response:**
 
   * **Content:** `{"attachment": "fsadfsadf"}`
-
-# Stats
-
-## Set stat
-
-  Sets a stat value
-
-* **URL**
-
-  /stats/set
-
-* **Method:**
-
-  `Post`
-  
-* **Params**
- 
-   `Token=[string]`
-
-   `stat_id=[integer]`
-
-   `value=[string]`
-
-## Get stat
-
-  Returns a stat value
-
-* **URL**
-
-  /stats/get
-
-* **Method:**
-
-  `GET`
-  
-* **Params**
- 
-   `Token=[string]`
-
-   `stat_id=[integer]`
-
-* **Response:**
-
-  * **Content:** `{"stat":good ""}`
