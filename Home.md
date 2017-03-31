@@ -38,9 +38,11 @@
 
    `stat_id=[integer]`
 
+   `user_id=[integer]`
+
 * **Response:**
 
-  * **Content:** `{value: 75, stat:{id: 54, type: "INT", name: "golazo", increment_only: true, max_change: 0, min_change: 0, max_value: 100, window: 0, default_value: 0, aggregated: 0, display_name: ""}}`
+  * **Content:** `{value: 75, stat:{id: 54, type: "INT", name: "best score", increment_only: true, max_change: 0, min_change: 0, max_value: 100, window: 0, default_value: 0, aggregated: 0}}`
 
 # Achievements
 
@@ -162,7 +164,7 @@
 
 ## Get attachment
 
-  Returns a leaderoard score attachment
+  Returns a leadeboard score attachment
 
 * **URL**
 
@@ -180,4 +182,4 @@
 
 * **Response:**
 
-  * **Content:** `{"attachment": "fsadfsadf"}`
+  * **Content:** `{"attachment": "REPLAY RAW DATA"}`
